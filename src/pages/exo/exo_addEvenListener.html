@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="flex justify-center mb-3 space-x-4">
+        <button class="btn btn-primary"><a href="/">Accueil</a></button>
+        <button class="btn btn-soft btn-secondary"><a href="./index.html">Retour Exercices</a></button>
+    </div>
+    
+    <h2 class="text-center text-2x1 font-bold m-4">Event au click</h2>
+    <p id="mon_titre">Titre</p>
+    <hr class="m-4">
+    <h2 class="text-center text-2x1 font-bold m-4">On teste d'espionner le clavier</h2>
+    <input type="text" id="input-text" placeholder="Entrez votre texte" class="border border-gray-400 rounded p-2">
+    <hr class="m-4">
+    <h2 class="text-center text-2x1 font-bold m-4">On enregistre le clavier</h2>
+    <textarea id="text-area" rows="4" cols="30" placeholder="Ecris si tu l'oses" class="border-b-2 border-blue-500 focus: outline-none"></textarea>
+    <div id="renderKey"></div>
+    <br>
+    <button id="submit-btn" class="btn btn-primary">Envoyer</button>
+    <hr class="m-4">
+    <h2 class="text-center text-2x1 font-bold m-4">Local Storage</h2>
+    <textarea id="text-area-storage" rows="4" cols="30" placeholder="Local Storage" class="border-b-2 border-blue-500 focus: outline-none"></textarea>
+    <div id="renderKey-storage"></div>
+    <hr class="m-4">
+    <!--<div id="result"></div>
+    <button id="refresh-btn" class="btn btn-primary">Refresh</button> -->
+
+    <script src="./exo_addEvenListener.js"></script>
+</body>
+</html>

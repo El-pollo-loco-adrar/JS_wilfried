@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="flex justify-center mb-3 space-x-4">
+        <button class="btn btn-primary"><a href="/">Accueil</a></button>
+        <button class="btn btn-soft btn-secondary"><a href="./index.html">Retour Exercices</a></button>
+    </div>
+    <div class="p-10 shadow-xl text-center space-y-10">
+        <h1 class="text-3xl font-bold text-gray-800">Compteur de Mensonge</h1>
+        <div class="border-4 w-80 border-[#f00f1] rounded-xl p-6 shadow-lg mx-auto">
+            <div id="counter" class="text-[10rem] font-extrabold text-red-500">0</div>
+            <button class="border-2 rounded-xl p-4 shadow-xl" id="increment-btn">Ajouter un mensonge</button>
+            <img id="bonus-img" src="../../../public/images/menteur.gif" alt="Bonus" class="mx-auto hidden rounded-xl shadow-lg m-10">
+            <p id="text"></p>
+        </div>
+    </div>
+    <script type="module" src="./mensonges.js"></script>
+</body>
+</html>
