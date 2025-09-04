@@ -1,12 +1,15 @@
 import { renderTimeline } from "./services/timelineService";
+import { chuck } from "./services/chuckServices";
 
 console.log('Hello World from main.js')
 
 //Page timeline
 document.addEventListener('DOMContentLoaded', () => {
     renderTimeline('#timeline');
-    console.log("ok");
 });
+
+//Appel de l'API chuck pour le h1 
+chuck();
 
 //On teste les variables d'environemment
 // console.log(import.meta.env.VITE_SOME_KEY) // "123"

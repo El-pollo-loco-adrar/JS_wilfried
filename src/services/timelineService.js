@@ -40,7 +40,6 @@ import { timelineSteps } from "./timelineData";
 export function renderTimeline() {
     timelineSteps.forEach((step) => {
 
-        console.log(step.year);
         const main = document.getElementById('main');
         const container = document.createElement('div');
 
